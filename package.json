@@ -1,0 +1,14 @@
+{
+  "name": "concrete-coatings-llc",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "photos": "python3 scripts/process-photos.py",
+    "build": "node scripts/build.mjs",
+    "build:live": "TARGET=live node scripts/build.mjs",
+    "preview": "mkdir -p .preview && ln -sfn ../dist .preview/concrete-coatings-llc && echo 'http://127.0.0.1:4321/concrete-coatings-llc/' && cd .preview && python3 -m http.server 4321 --bind 127.0.0.1"
+  },
+  "devDependencies": {
+    "@phosphor-icons/core": "^2.1.1"
+  }
+}

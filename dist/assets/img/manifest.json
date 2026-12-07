@@ -1,0 +1,385 @@
+{
+ "garage-closeup": {
+  "w": 1990,
+  "h": 1072,
+  "color": "#85888c",
+  "variants": [
+   {
+    "file": "garage-closeup-480.webp",
+    "w": 480,
+    "h": 259
+   },
+   {
+    "file": "garage-closeup-960.webp",
+    "w": 960,
+    "h": 517
+   },
+   {
+    "file": "garage-closeup-1600.webp",
+    "w": 1600,
+    "h": 862
+   }
+  ]
+ },
+ "garage-interior": {
+  "w": 1222,
+  "h": 1206,
+  "color": "#74736f",
+  "variants": [
+   {
+    "file": "garage-interior-480.webp",
+    "w": 480,
+    "h": 474
+   },
+   {
+    "file": "garage-interior-960.webp",
+    "w": 960,
+    "h": 947
+   },
+   {
+    "file": "garage-interior-1222.webp",
+    "w": 1222,
+    "h": 1206
+   }
+  ]
+ },
+ "porch-front": {
+  "w": 828,
+  "h": 1104,
+  "color": "#7b6d5d",
+  "variants": [
+   {
+    "file": "porch-front-480.webp",
+    "w": 480,
+    "h": 640
+   },
+   {
+    "file": "porch-front-828.webp",
+    "w": 828,
+    "h": 1104
+   }
+  ]
+ },
+ "porch-sunset": {
+  "w": 828,
+  "h": 1104,
+  "color": "#756b5c",
+  "variants": [
+   {
+    "file": "porch-sunset-480.webp",
+    "w": 480,
+    "h": 640
+   },
+   {
+    "file": "porch-sunset-828.webp",
+    "w": 828,
+    "h": 1104
+   }
+  ]
+ },
+ "splash-flake": {
+  "w": 1234,
+  "h": 1232,
+  "color": "#4b7ba5",
+  "variants": [
+   {
+    "file": "splash-flake-480.webp",
+    "w": 480,
+    "h": 479
+   },
+   {
+    "file": "splash-flake-960.webp",
+    "w": 960,
+    "h": 958
+   },
+   {
+    "file": "splash-flake-1234.webp",
+    "w": 1234,
+    "h": 1232
+   }
+  ]
+ },
+ "splash-pad": {
+  "w": 828,
+  "h": 1104,
+  "color": "#6c6a53",
+  "variants": [
+   {
+    "file": "splash-pad-480.webp",
+    "w": 480,
+    "h": 640
+   },
+   {
+    "file": "splash-pad-828.webp",
+    "w": 828,
+    "h": 1104
+   }
+  ]
+ },
+ "svc-commercial": {
+  "w": 1600,
+  "h": 900,
+  "color": "#7f8081",
+  "variants": [
+   {
+    "file": "svc-commercial-480.webp",
+    "w": 480,
+    "h": 270
+   },
+   {
+    "file": "svc-commercial-960.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "file": "svc-commercial-1600.webp",
+    "w": 1600,
+    "h": 900
+   }
+  ]
+ },
+ "svc-epoxy": {
+  "w": 1600,
+  "h": 900,
+  "color": "#8b8e92",
+  "variants": [
+   {
+    "file": "svc-epoxy-480.webp",
+    "w": 480,
+    "h": 270
+   },
+   {
+    "file": "svc-epoxy-960.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "file": "svc-epoxy-1600.webp",
+    "w": 1600,
+    "h": 900
+   }
+  ]
+ },
+ "svc-flake": {
+  "w": 1600,
+  "h": 900,
+  "color": "#8d8c88",
+  "variants": [
+   {
+    "file": "svc-flake-480.webp",
+    "w": 480,
+    "h": 270
+   },
+   {
+    "file": "svc-flake-960.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "file": "svc-flake-1600.webp",
+    "w": 1600,
+    "h": 900
+   }
+  ]
+ },
+ "svc-garage": {
+  "w": 1600,
+  "h": 900,
+  "color": "#a2a29e",
+  "variants": [
+   {
+    "file": "svc-garage-480.webp",
+    "w": 480,
+    "h": 270
+   },
+   {
+    "file": "svc-garage-960.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "file": "svc-garage-1600.webp",
+    "w": 1600,
+    "h": 900
+   }
+  ]
+ },
+ "svc-metallic": {
+  "w": 1600,
+  "h": 900,
+  "color": "#8b867f",
+  "variants": [
+   {
+    "file": "svc-metallic-480.webp",
+    "w": 480,
+    "h": 270
+   },
+   {
+    "file": "svc-metallic-960.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "file": "svc-metallic-1600.webp",
+    "w": 1600,
+    "h": 900
+   }
+  ]
+ },
+ "svc-polish": {
+  "w": 1600,
+  "h": 900,
+  "color": "#a08e76",
+  "variants": [
+   {
+    "file": "svc-polish-480.webp",
+    "w": 480,
+    "h": 270
+   },
+   {
+    "file": "svc-polish-960.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "file": "svc-polish-1600.webp",
+    "w": 1600,
+    "h": 900
+   }
+  ]
+ },
+ "tex-bare": {
+  "w": 1600,
+  "h": 1000,
+  "color": "#908e89",
+  "variants": [
+   {
+    "file": "tex-bare-480.webp",
+    "w": 480,
+    "h": 300
+   },
+   {
+    "file": "tex-bare-960.webp",
+    "w": 960,
+    "h": 600
+   },
+   {
+    "file": "tex-bare-1600.webp",
+    "w": 1600,
+    "h": 1000
+   }
+  ]
+ },
+ "tex-ground": {
+  "w": 1600,
+  "h": 1000,
+  "color": "#b2b1ad",
+  "variants": [
+   {
+    "file": "tex-ground-480.webp",
+    "w": 480,
+    "h": 300
+   },
+   {
+    "file": "tex-ground-960.webp",
+    "w": 960,
+    "h": 600
+   },
+   {
+    "file": "tex-ground-1600.webp",
+    "w": 1600,
+    "h": 1000
+   }
+  ]
+ },
+ "tex-base": {
+  "w": 1600,
+  "h": 1000,
+  "color": "#93969b",
+  "variants": [
+   {
+    "file": "tex-base-480.webp",
+    "w": 480,
+    "h": 300
+   },
+   {
+    "file": "tex-base-960.webp",
+    "w": 960,
+    "h": 600
+   },
+   {
+    "file": "tex-base-1600.webp",
+    "w": 1600,
+    "h": 1000
+   }
+  ]
+ },
+ "tex-flake-matte": {
+  "w": 1600,
+  "h": 1000,
+  "color": "#9ea0a3",
+  "variants": [
+   {
+    "file": "tex-flake-matte-480.webp",
+    "w": 480,
+    "h": 300
+   },
+   {
+    "file": "tex-flake-matte-960.webp",
+    "w": 960,
+    "h": 600
+   },
+   {
+    "file": "tex-flake-matte-1600.webp",
+    "w": 1600,
+    "h": 1000
+   }
+  ]
+ },
+ "tex-flake": {
+  "w": 1600,
+  "h": 1000,
+  "color": "#b0b2b4",
+  "variants": [
+   {
+    "file": "tex-flake-480.webp",
+    "w": 480,
+    "h": 300
+   },
+   {
+    "file": "tex-flake-960.webp",
+    "w": 960,
+    "h": 600
+   },
+   {
+    "file": "tex-flake-1600.webp",
+    "w": 1600,
+    "h": 1000
+   }
+  ]
+ },
+ "logo-h": {
+  "w": 683,
+  "h": 132,
+  "color": "transparent",
+  "variants": [
+   {
+    "file": "logo-h.webp",
+    "w": 683,
+    "h": 132
+   }
+  ]
+ },
+ "logo-icon": {
+  "w": 160,
+  "h": 104,
+  "color": "transparent",
+  "variants": [
+   {
+    "file": "logo-icon.webp",
+    "w": 160,
+    "h": 104
+   }
+  ]
+ }
+}

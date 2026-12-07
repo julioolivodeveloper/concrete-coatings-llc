@@ -1,0 +1,6 @@
+node_modules/
+.preview/
+.DS_Store
+*.log
+# Canva Pro stock originals: licensed for use inside the site, not for download as raw files
+stock-photos/*.jpg
