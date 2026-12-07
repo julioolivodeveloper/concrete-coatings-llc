@@ -116,6 +116,28 @@
    }
   ]
  },
+ "svc-coatings": {
+  "w": 1600,
+  "h": 900,
+  "color": "#7b7c7d",
+  "variants": [
+   {
+    "file": "svc-coatings-480.webp",
+    "w": 480,
+    "h": 270
+   },
+   {
+    "file": "svc-coatings-960.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "file": "svc-coatings-1600.webp",
+    "w": 1600,
+    "h": 900
+   }
+  ]
+ },
  "svc-commercial": {
   "w": 1600,
   "h": 900,
@@ -133,6 +155,28 @@
    },
    {
     "file": "svc-commercial-1600.webp",
+    "w": 1600,
+    "h": 900
+   }
+  ]
+ },
+ "svc-decorative": {
+  "w": 1600,
+  "h": 900,
+  "color": "#76797c",
+  "variants": [
+   {
+    "file": "svc-decorative-480.webp",
+    "w": 480,
+    "h": 270
+   },
+   {
+    "file": "svc-decorative-960.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "file": "svc-decorative-1600.webp",
     "w": 1600,
     "h": 900
    }
@@ -182,6 +226,28 @@
    }
   ]
  },
+ "svc-floorpolish": {
+  "w": 1600,
+  "h": 900,
+  "color": "#8f8274",
+  "variants": [
+   {
+    "file": "svc-floorpolish-480.webp",
+    "w": 480,
+    "h": 270
+   },
+   {
+    "file": "svc-floorpolish-960.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "file": "svc-floorpolish-1600.webp",
+    "w": 1600,
+    "h": 900
+   }
+  ]
+ },
  "svc-garage": {
   "w": 1600,
   "h": 900,
@@ -199,6 +265,28 @@
    },
    {
     "file": "svc-garage-1600.webp",
+    "w": 1600,
+    "h": 900
+   }
+  ]
+ },
+ "svc-grinding": {
+  "w": 1600,
+  "h": 900,
+  "color": "#64625f",
+  "variants": [
+   {
+    "file": "svc-grinding-480.webp",
+    "w": 480,
+    "h": 270
+   },
+   {
+    "file": "svc-grinding-960.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "file": "svc-grinding-1600.webp",
     "w": 1600,
     "h": 900
    }
@@ -243,6 +331,116 @@
    },
    {
     "file": "svc-polish-1600.webp",
+    "w": 1600,
+    "h": 900
+   }
+  ]
+ },
+ "svc-prep": {
+  "w": 1600,
+  "h": 900,
+  "color": "#a5a19c",
+  "variants": [
+   {
+    "file": "svc-prep-480.webp",
+    "w": 480,
+    "h": 270
+   },
+   {
+    "file": "svc-prep-960.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "file": "svc-prep-1600.webp",
+    "w": 1600,
+    "h": 900
+   }
+  ]
+ },
+ "svc-repairs": {
+  "w": 1600,
+  "h": 900,
+  "color": "#99938c",
+  "variants": [
+   {
+    "file": "svc-repairs-480.webp",
+    "w": 480,
+    "h": 270
+   },
+   {
+    "file": "svc-repairs-960.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "file": "svc-repairs-1600.webp",
+    "w": 1600,
+    "h": 900
+   }
+  ]
+ },
+ "svc-residential": {
+  "w": 1600,
+  "h": 900,
+  "color": "#7a8983",
+  "variants": [
+   {
+    "file": "svc-residential-480.webp",
+    "w": 480,
+    "h": 270
+   },
+   {
+    "file": "svc-residential-960.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "file": "svc-residential-1600.webp",
+    "w": 1600,
+    "h": 900
+   }
+  ]
+ },
+ "svc-restoration": {
+  "w": 1600,
+  "h": 900,
+  "color": "#87775d",
+  "variants": [
+   {
+    "file": "svc-restoration-480.webp",
+    "w": 480,
+    "h": 270
+   },
+   {
+    "file": "svc-restoration-960.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "file": "svc-restoration-1600.webp",
+    "w": 1600,
+    "h": 900
+   }
+  ]
+ },
+ "svc-sealing": {
+  "w": 1600,
+  "h": 900,
+  "color": "#8e8777",
+  "variants": [
+   {
+    "file": "svc-sealing-480.webp",
+    "w": 480,
+    "h": 270
+   },
+   {
+    "file": "svc-sealing-960.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "file": "svc-sealing-1600.webp",
     "w": 1600,
     "h": 900
    }

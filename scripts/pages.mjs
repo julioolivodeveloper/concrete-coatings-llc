@@ -18,10 +18,30 @@ const waMsg = (c, topic) =>
     ? c.t(`Hi Concrete Coatings LLC! I’d like a free estimate for ${topic}.`, `¡Hola Concrete Coatings LLC! Me gustaría una cotización gratis para ${topic}.`)
     : c.t('Hi Concrete Coatings LLC! I’d like a free estimate for my concrete project.', '¡Hola Concrete Coatings LLC! Me gustaría una cotización gratis para mi proyecto de concreto.');
 
-function pageHero(c, { cr, eyebrowText, title, lead, media = '', actions = true, topic = '', cls = '' }) {
-  return `<section class="page-hero ${cls}"><div class="page-hero-bg" aria-hidden="true"></div><div class="container"><div class="ph-grid${media ? ' has-media' : ''}"><div class="ph-copy">${cr.html}${eyebrowText ? eyebrow(eyebrowText, true) : ''}<h1>${title}</h1>${lead ? `<p class="ph-lead">${lead}</p>` : ''}${
+/** Background photo slideshow (home + services heroes). slides: [{ id, pos, title }] */
+function slideshow(c, slides) {
+  const total = String(slides.length).padStart(2, '0');
+  return {
+    bg: `<div class="hero-media-bg" aria-hidden="true">${slides.map((s, i) => `<div class="hero-slide${i === 0 ? ' is-active' : ''}" style="--op:${s.pos}">${img(c, s.id, { alt: '', sizes: '100vw', eager: i === 0 })}</div>`).join('')}</div>
+  <div class="hero-shade" aria-hidden="true"></div>`,
+    controls: `<div class="container hero-controls">
+    <p class="hs-caption"><span class="hs-count"><b>01</b> / ${total}</span><span class="hs-title">${esc(slides[0].title)}</span></p>
+    <div class="hs-dots">${slides.map((s, i) => `<button type="button" class="hs-dot${i === 0 ? ' is-active' : ''}" data-title="${esc(s.title)}" aria-label="${c.t('Show photo', 'Ver foto')} ${i + 1}: ${esc(s.title)}"><span></span></button>`).join('')}</div>
+  </div>`,
+  };
+}
+
+const heroTrust = (c) => `<ul class="hero-trust">
+        <li><a href="${B.googleUrl}" target="_blank" rel="noopener">${googleG}<span>${stars()}<small>${c.t('5-star reviews on Google', 'Reseñas de 5 estrellas en Google')}</small></span></a></li>
+        <li>${icon('house-line')}<span><strong>${c.t('Residential', 'Residencial')}</strong><small>${c.t('& commercial', 'y comercial')}</small></span></li>
+        <li>${icon('shield-check')}<span><strong>${c.t('Prep-first', 'Preparación')}</strong><small>${c.t('built to last', 'que dura')}</small></span></li>
+      </ul>`;
+
+function pageHero(c, { cr, eyebrowText, title, lead, media = '', actions = true, topic = '', cls = '', slides = null, trust = false }) {
+  const show = slides ? slideshow(c, slides) : null;
+  return `<section class="page-hero ${cls}${show ? ' hero-slides' : ''}"${show ? ' data-hero' : ''}>${show ? show.bg : '<div class="page-hero-bg" aria-hidden="true"></div>'}<div class="container"><div class="ph-grid${media ? ' has-media' : ''}"><div class="ph-copy">${cr.html}${eyebrowText ? eyebrow(eyebrowText, true) : ''}<h1>${title}</h1>${lead ? `<p class="ph-lead">${lead}</p>` : ''}${
     actions ? `<div class="ph-actions">${contactBtn(c, { topic })}${callBtn(c, 'btn btn-glass')}</div>` : ''
-  }</div>${media}</div></div></section>`;
+  }${trust ? heroTrust(c) : ''}</div>${media}</div></div>${show ? show.controls : ''}</section>`;
 }
 
 function processSteps(c) {
@@ -81,21 +101,17 @@ export function home(c) {
     ['map-pin', c.t('Local & accountable', 'Locales y responsables'), c.t('We are based at 1001 McKenzie Ave in Panama City and we stand behind every floor we install.', 'Estamos en 1001 McKenzie Ave en Panama City y respondemos por cada piso que instalamos.')],
   ];
   const homeFaq = [faq[0], faq[3], faq[4], faq[7], faq[11]];
+  const hs = slideshow(c, HERO_SLIDES.map(([id, pos]) => ({ id, pos, title: c.L(projectOf(id).title) })));
   const body = `
 <section class="hero hero-slides" data-hero>
-  <div class="hero-media-bg" aria-hidden="true">${HERO_SLIDES.map(([id, pos], i) => `<div class="hero-slide${i === 0 ? ' is-active' : ''}" style="--op:${pos}">${img(c, id, { alt: '', sizes: '100vw', eager: i === 0 })}</div>`).join('')}</div>
-  <div class="hero-shade" aria-hidden="true"></div>
+  ${hs.bg}
   <div class="container hero-grid">
     <div class="hero-copy">
       <p class="pill">${icon('map-pin', 'fill')}<span>${c.t('Panama City · Bay County · 30A · Destin', 'Panama City · Condado de Bay · 30A · Destin')}</span></p>
       <h1>${c.t('Concrete floors built for the <em>Florida coast.</em>', 'Pisos de concreto hechos para la <em>costa de Florida.</em>')}</h1>
       <p class="hero-lead">${c.t('Epoxy, flake, metallic and polished concrete for homes and businesses — installed with real surface prep and materials made for heat, humidity and salt air.', 'Pisos epóxicos, de escamas, metálicos y concreto pulido para casas y negocios, instalados con una preparación real y materiales hechos para el calor, la humedad y el aire salado.')}</p>
       <div class="hero-ctas">${contactBtn(c, { cls: 'btn btn-primary btn-lg' })}${callBtn(c, 'btn btn-glass btn-lg')}</div>
-      <ul class="hero-trust">
-        <li><a href="${B.googleUrl}" target="_blank" rel="noopener">${googleG}<span>${stars()}<small>${c.t('5-star reviews on Google', 'Reseñas de 5 estrellas en Google')}</small></span></a></li>
-        <li>${icon('house-line')}<span><strong>${c.t('Residential', 'Residencial')}</strong><small>${c.t('& commercial', 'y comercial')}</small></span></li>
-        <li>${icon('shield-check')}<span><strong>${c.t('Prep-first', 'Preparación')}</strong><small>${c.t('built to last', 'que dura')}</small></span></li>
-      </ul>
+      ${heroTrust(c)}
     </div>
     <aside class="hero-review" aria-label="${c.t('Google review', 'Reseña de Google')}">
       <div class="hr-top">${stars()}${googleG}</div>
@@ -103,10 +119,7 @@ export function home(c) {
       <span>Kris Hefner · ${c.t('Google review', 'Reseña en Google')}</span>
     </aside>
   </div>
-  <div class="container hero-controls">
-    <p class="hs-caption"><span class="hs-count"><b>01</b> / ${String(HERO_SLIDES.length).padStart(2, '0')}</span><span class="hs-title">${esc(c.L(projectOf(HERO_SLIDES[0][0]).title))}</span></p>
-    <div class="hs-dots">${HERO_SLIDES.map(([id], i) => `<button type="button" class="hs-dot${i === 0 ? ' is-active' : ''}" data-title="${esc(c.L(projectOf(id).title))}" aria-label="${c.t('Show photo', 'Ver foto')} ${i + 1}: ${esc(c.L(projectOf(id).title))}"><span></span></button>`).join('')}</div>
-  </div>
+  ${hs.controls}
 </section>
 <div class="marquee" aria-hidden="true"><div class="marquee-track">${[...services, ...services].map((s) => `<span>${icon(s.icon)}${esc(c.L(s.name))}</span>`).join('')}</div></div>
 
@@ -236,6 +249,8 @@ ${ctaBand(c)}`;
 // ================================================================== SERVICES HUB
 export function servicesHub(c) {
   const cr = crumbs(c, [{ name: c.t('Services', 'Servicios'), href: '/services/' }]);
+  const heroSlides = ['garage-floor-coatings', 'metallic-epoxy-flooring', 'concrete-polishing', 'commercial-concrete-coatings', 'flake-floor-systems', 'residential-concrete-coatings', 'decorative-concrete-finishes', 'concrete-grinding']
+    .map((slug) => ({ id: svcBy[slug].card.img, pos: svcBy[slug].card.pos, title: c.L(svcBy[slug].name) }));
   const groups = [
     { id: 'coatings', title: c.t('Coating systems', 'Sistemas de recubrimiento'), text: c.t('Seamless, durable floors with the color, texture and finish you choose.', 'Pisos continuos y resistentes con el color, la textura y el acabado que elijas.'), list: ['concrete-coatings', 'epoxy-flooring', 'flake-floor-systems', 'metallic-epoxy-flooring', 'garage-floor-coatings', 'residential-concrete-coatings', 'commercial-concrete-coatings', 'decorative-concrete-finishes'] },
     { id: 'polishing', title: c.t('Polishing', 'Pulido'), text: c.t('A natural shine that comes from the concrete itself.', 'Un brillo natural que sale del mismo concreto.'), list: ['concrete-polishing', 'floor-polishing'] },
@@ -246,12 +261,14 @@ export function servicesHub(c) {
     eyebrowText: c.t('Our services', 'Nuestros servicios'),
     title: c.t('Concrete coating services in <em>Panama City & Bay County</em>', 'Servicios de recubrimiento de concreto en <em>Panama City y el condado de Bay</em>'),
     lead: c.t('Fifteen specialized services for residential and commercial concrete — all from one local team.', 'Quince servicios especializados para concreto residencial y comercial, todos con un mismo equipo local.'),
+    slides: heroSlides,
+    trust: true,
   })}
 <section class="section"><div class="container">
   <nav class="group-nav" aria-label="${c.t('Service groups', 'Grupos de servicios')}">${groups.map((g) => `<a href="#${g.id}">${esc(g.title)}<span>${g.list.length}</span></a>`).join('')}</nav>
   ${groups
     .map(
-      (g) => `<div class="svc-group" id="${g.id}"><div class="svc-group-head"><h2>${esc(g.title)}</h2><p>${esc(g.text)}</p></div><div class="svc-grid">${g.list.map((s) => serviceCard(c, svcBy[s])).join('')}</div></div>`,
+      (g) => `<div class="svc-group" id="${g.id}"><div class="svc-group-head"><h2>${esc(g.title)}</h2><p>${esc(g.text)}</p></div><div class="svc-grid photo">${g.list.map((s) => serviceCard(c, svcBy[s], { photo: true })).join('')}</div></div>`,
     )
     .join('')}
   <div class="help-box reveal">${icon('question')}<div><h3>${c.t('Not sure which service you need?', '¿No sabes qué servicio necesitas?')}</h3><p>${c.t('Send us a photo of your concrete and tell us how you use the space. We’ll recommend the right system — no pressure.', 'Mándanos una foto de tu concreto y cuéntanos cómo usas el espacio. Te recomendamos el sistema correcto, sin presión.')}</p></div>${contactBtn(c, { label: c.t('Get a recommendation', 'Pide una recomendación') })}</div>

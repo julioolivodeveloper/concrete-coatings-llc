@@ -200,6 +200,7 @@ export const services = [
   },
   {
     slug: 'concrete-grinding',
+    card: { img: 'svc-grinding', pos: '62% 45%' }, // stock background on the service cards
     icon: 'disc',
     img: 'garage-closeup',
     family: 'prep',
@@ -238,6 +239,7 @@ export const services = [
   },
   {
     slug: 'concrete-sealing',
+    card: { img: 'svc-sealing', pos: '45% 55%' }, // stock background on the service cards
     icon: 'shield-check',
     img: 'porch-front',
     family: 'seal',
@@ -276,6 +278,7 @@ export const services = [
   },
   {
     slug: 'concrete-coatings',
+    card: { img: 'svc-coatings', pos: '35% 50%' }, // stock background on the service cards
     icon: 'stack',
     img: 'porch-sunset',
     family: 'coating',
@@ -315,6 +318,7 @@ export const services = [
   },
   {
     slug: 'concrete-surface-preparation',
+    card: { img: 'svc-prep', pos: '50% 62%' }, // stock background on the service cards
     icon: 'toolbox',
     img: 'garage-interior',
     family: 'prep',
@@ -353,6 +357,7 @@ export const services = [
   },
   {
     slug: 'concrete-repairs',
+    card: { img: 'svc-repairs', pos: '42% 50%' }, // stock background on the service cards
     icon: 'hammer',
     img: 'garage-closeup',
     family: 'repair',
@@ -471,6 +476,7 @@ export const services = [
   },
   {
     slug: 'residential-concrete-coatings',
+    card: { img: 'svc-residential', pos: '42% 60%' }, // stock background on the service cards
     icon: 'house-line',
     img: 'porch-front',
     family: 'coating',
@@ -509,6 +515,7 @@ export const services = [
   },
   {
     slug: 'decorative-concrete-finishes',
+    card: { img: 'svc-decorative', pos: '50% 60%' }, // stock background on the service cards
     icon: 'palette',
     img: 'splash-pad',
     family: 'coating',
@@ -547,6 +554,7 @@ export const services = [
   },
   {
     slug: 'concrete-restoration',
+    card: { img: 'svc-restoration', pos: '45% 55%' }, // stock background on the service cards
     icon: 'clock-counter-clockwise',
     img: 'porch-sunset',
     family: 'repair',
@@ -585,6 +593,7 @@ export const services = [
   },
   {
     slug: 'floor-polishing',
+    card: { img: 'svc-floorpolish', pos: '72% 60%' }, // stock background on the service cards
     icon: 'sun',
     img: 'splash-flake',
     family: 'polish',
